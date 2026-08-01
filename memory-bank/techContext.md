@@ -34,7 +34,7 @@
 
 ### Local Environment
 - **Laravel Herd**: Local development server
-- **Project Path**: `C:\Users\Ross Gerring\Herd\spa`
+- **Project Path**: `/Volumes/2TB/projects/squash/stats` (Herd-linked as `spa`)
 - **URL**: `https://spa.test`
 - **PHP Version**: 8.3.x (via Herd)
 
